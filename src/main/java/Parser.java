@@ -25,6 +25,9 @@ public class Parser {
                 musicParts[4]
             );
             System.out.println(s.getSong());
+            // DiscordPresence.setPresence(s.getSong())
+            DiscordPresence d = new DiscordPresence();
+            d.setPresence(s.getSong());
         }
     }
 }
