@@ -5,6 +5,12 @@ import java.io.InputStreamReader;
 
 public class Listener {
 
+    private DiscordPresence discordPresence = null;
+
+    public Listener(DiscordPresence currentPresence) {
+        discordPresence = currentPresence;
+    }
+
     public void createListener() {
         ProcessBuilder pb = new ProcessBuilder(
             "playerctl",
@@ -18,7 +24,7 @@ public class Listener {
 
     void listen(ProcessBuilder pb) {
         pb.redirectErrorStream(true);
-        Parser p = new Parser();
+        Parser p = new Parser(discordPresence);
         try {
             Process process = pb.start();
             InputStream is = process.getInputStream();

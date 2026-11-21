@@ -3,6 +3,12 @@ import java.io.IOException;
 
 public class Parser {
 
+    private DiscordPresence discordPresence = null;
+
+    public Parser(DiscordPresence currentPresence) {
+        discordPresence = currentPresence;
+    }
+
     public void readCtl(BufferedReader reader) {
         String line = null;
         try {
@@ -25,9 +31,9 @@ public class Parser {
                 musicParts[4]
             );
             System.out.println(s.getSong());
-            // DiscordPresence.setPresence(s.getSong())
-            DiscordPresence d = new DiscordPresence();
-            d.setPresence(s.getSong());
+            if (discordPresence != null) {
+                discordPresence.setPresence(s.getTitle());
+            }
         }
     }
 }
