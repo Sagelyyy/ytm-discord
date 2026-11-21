@@ -6,3 +6,9 @@
  */
 
 rootProject.name = "ytm-discord"
+
+includeBuild("../jDRPC") {
+    dependencySubstitution {
+        substitute(module("com.github.CrashSystemZ:jDRPC")).using(project(":"))
+    }
+}

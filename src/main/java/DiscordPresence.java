@@ -1,6 +1,7 @@
 import fun.crashsystem.jdrpc.DiscordIPC;
 import fun.crashsystem.jdrpc.activity.Activity;
 import fun.crashsystem.jdrpc.activity.ActivityType;
+import fun.crashsystem.jdrpc.activity.StatusDisplayType;
 import java.io.IOException;
 
 public class DiscordPresence {
@@ -19,16 +20,17 @@ public class DiscordPresence {
         }
     }
 
-    public void setPresence(String song) {
+    public void setPresence(Song songData) {
         if (clientConnection != null) {
             try {
                 Activity activity = new Activity.Builder()
+                    .setStatusDisplayType(StatusDisplayType.DETAILS)
                     .setType(ActivityType.LISTENING)
-                    .setState("Main Menu")
-                    .setDetails(song)
-                    .setLargeImage("game-logo", "jDRPC")
+                    .setState(songData.getArtist())
+                    .setDetails(songData.getTitle())
+                    .setLargeImage(songData.getArtUrl())
+                    .setSmallImage(songData.getArtUrl(), songData.getAlbum())
                     .setStartTimestamp(System.currentTimeMillis() / 1000L)
-                    .addButton("GitHub", "https://github.com/")
                     .build();
 
                 clientConnection.setActivity(activity);

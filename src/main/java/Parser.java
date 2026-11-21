@@ -22,17 +22,32 @@ public class Parser {
 
     private void parse(String line) {
         System.out.print("\033\143");
+
         String[] musicParts = line.split("\\|");
         if (musicParts[0].contains("music.youtube.com")) {
             Song s = new Song(
                 musicParts[1],
                 musicParts[2],
                 musicParts[3],
-                musicParts[4]
+                musicParts[4],
+                musicParts[5]
             );
-            System.out.println(s.getSong());
+            if (musicParts.length < 6) {
+                return;
+            }
+            if (s.getTitle().isBlank()) {
+                return;
+            }
+            if (s.getAlbum().isBlank()) {
+                return;
+            }
+            if (s.getArtUrl().isBlank()) {
+                return;
+            }
+
             if (discordPresence != null) {
-                discordPresence.setPresence(s.getTitle());
+                System.out.println(s.getSong());
+                discordPresence.setPresence(s);
             }
         }
     }

@@ -16,7 +16,7 @@ public class Listener {
             "playerctl",
             "metadata",
             "--format",
-            "{{xesam:url}}|{{artist}}|{{album}}|{{title}}|{{status}}",
+            "{{xesam:url}}|{{artist}}|{{album}}|{{title}}|{{status}}|{{mpris:artUrl}}",
             "--follow"
         );
         listen(pb);
