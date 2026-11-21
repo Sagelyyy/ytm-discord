@@ -25,7 +25,7 @@ public class Listener {
             BufferedReader reader = new BufferedReader(
                 new InputStreamReader(is)
             );
-            p.parse(reader);
+            p.readCtl(reader);
         } catch (IOException e) {
             e.printStackTrace();
         }
