@@ -4,20 +4,17 @@ class Song {
     private String album;
     private String title;
     private String playerStatus;
-    private String artUrl;
 
     public Song(
         String currentArtist,
         String currentAlbum,
         String currentTitle,
-        String currentPlayerStatus,
-        String currentArt
+        String currentPlayerStatus
     ) {
         artist = currentArtist;
         album = currentAlbum;
         title = currentTitle;
         playerStatus = currentPlayerStatus;
-        artUrl = currentArt;
     }
 
     public String getSong() {
@@ -43,9 +40,5 @@ class Song {
 
     public String getPlayerStatus() {
         return playerStatus;
-    }
-
-    public String getArtUrl() {
-        return artUrl;
     }
 }

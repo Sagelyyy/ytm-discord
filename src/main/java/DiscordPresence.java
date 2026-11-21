@@ -28,8 +28,8 @@ public class DiscordPresence {
                     .setType(ActivityType.LISTENING)
                     .setState(songData.getArtist())
                     .setDetails(songData.getTitle())
-                    .setLargeImage(songData.getArtUrl())
-                    .setSmallImage(songData.getArtUrl(), songData.getAlbum())
+                    // .setLargeImage(songData.getArtUrl())
+                    // .setSmallImage(songData.getArtUrl(), songData.getAlbum())
                     .setStartTimestamp(System.currentTimeMillis() / 1000L)
                     .build();
 

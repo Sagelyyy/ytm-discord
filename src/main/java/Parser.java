@@ -29,21 +29,17 @@ public class Parser {
                 musicParts[1],
                 musicParts[2],
                 musicParts[3],
-                musicParts[4],
-                musicParts[5]
+                musicParts[4]
             );
-            if (musicParts.length < 6) {
-                return;
-            }
             if (s.getTitle().isBlank()) {
                 return;
             }
             if (s.getAlbum().isBlank()) {
                 return;
             }
-            if (s.getArtUrl().isBlank()) {
-                return;
-            }
+
+            //AlbumArt al = new AlbumArt();
+            //System.out.println(al.getAlbumArt(s.getArtist(), s.getAlbum()));
 
             if (discordPresence != null) {
                 System.out.println(s.getSong());
