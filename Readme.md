@@ -1,11 +1,11 @@
 # YTM-Discord
 
 <p align="center">
-  <img src="screenshots/profile.png"
+  <img src="screenshots/rich_presence_sm.png"
        alt="Discord Profile"
        align="middle">
   &nbsp;&nbsp;
-  <img src="screenshots/rich-presence.png"
+  <img src="screenshots/rich_presence_lg.png"
        alt="Discord Rich Presence"
        align="middle">
 </p>
