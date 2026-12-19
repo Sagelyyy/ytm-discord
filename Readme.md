@@ -1,7 +1,14 @@
 # YTM-Discord
 
-![Discord Rich Presence in the User List](screenshots/rich_presence_sm.png)
-![Discord Rich Presence in the User Profile](screenshots/rich_presence_lg.png)
+<p align="center">
+  <img src="screenshots/profile.png"
+       alt="Discord Profile"
+       align="middle">
+  &nbsp;&nbsp;
+  <img src="screenshots/rich-presence.png"
+       alt="Discord Rich Presence"
+       align="middle">
+</p>
 
 YTM-Discord is a lightweight Linux application that displays what
 you're listening to on YouTube Music through Discord Rich Presence.
