@@ -21,7 +21,7 @@ public class Parser {
     }
 
     private void parse(String line) {
-        System.out.print("\033\143");
+        // System.out.print("\033\143");
 
         String[] musicParts = line.split("\\|");
         if (musicParts[0].contains("music.youtube.com")) {
